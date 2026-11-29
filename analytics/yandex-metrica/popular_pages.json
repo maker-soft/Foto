@@ -13,8 +13,8 @@
     "sort": [
       "-ym:pv:pageviews"
     ],
-    "date1": "2026-08-31",
-    "date2": "2026-11-28",
+    "date1": "2026-09-01",
+    "date2": "2026-11-29",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -44,7 +44,7 @@
         }
       ],
       "metrics": [
-        1005.0,
+        1004.0,
         480.0
       ]
     },
@@ -56,8 +56,8 @@
         }
       ],
       "metrics": [
-        525.0,
-        237.0
+        521.0,
+        236.0
       ]
     },
     {
@@ -330,19 +330,19 @@
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 1896,
-  "sample_space": 1896,
+  "sample_size": 1891,
+  "sample_space": 1891,
   "data_lag": 0,
   "totals": [
-    1893.0,
-    588.0
+    1888.0,
+    589.0
   ],
   "min": [
     1.0,
     1.0
   ],
   "max": [
-    1005.0,
+    1004.0,
     480.0
   ]
 }
