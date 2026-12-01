@@ -1,12 +1,12 @@
 {
-  "exported_at_utc": "2026-11-30T11:35:09.760438+00:00",
+  "exported_at_utc": "2026-12-01T19:15:31.292965+00:00",
   "counter_id": "111851028",
   "counter_name": "Photobook-nsk.ru",
   "site": "photobook-nsk.ru",
   "permission": "own",
   "period": {
-    "date1": "2026-09-02",
-    "date2": "2026-11-30",
+    "date1": "2026-09-03",
+    "date2": "2026-12-01",
     "days": 90
   },
   "goal_count": 9,
@@ -68,8 +68,8 @@
     {
       "name": "browsers",
       "status": "ok",
-      "rows": 16,
-      "total_rows": 16,
+      "rows": 17,
+      "total_rows": 17,
       "sampled": false,
       "sample_share": 1.0,
       "contains_sensitive_data": false
