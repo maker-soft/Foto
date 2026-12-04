@@ -17,8 +17,8 @@
     "sort": [
       "-ym:s:visits"
     ],
-    "date1": "2026-09-05",
-    "date2": "2026-12-03",
+    "date1": "2026-09-06",
+    "date2": "2026-12-04",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -48,12 +48,12 @@
         }
       ],
       "metrics": [
-        636.0,
-        448.0,
-        1448.0,
-        23.11320755,
-        2.27672956,
-        177.27672956
+        631.0,
+        446.0,
+        1425.0,
+        23.13787639,
+        2.25832013,
+        173.68462758
       ]
     },
     {
@@ -64,12 +64,12 @@
         }
       ],
       "metrics": [
-        127.0,
-        107.0,
-        195.0,
-        24.40944882,
-        1.53543307,
-        181.0
+        126.0,
+        106.0,
+        193.0,
+        23.80952381,
+        1.53174603,
+        178.79365079
       ]
     },
     {
@@ -251,22 +251,6 @@
     {
       "dimensions": [
         {
-          "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/questions",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        1.0,
-        100.0,
-        1.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
           "name": "https://photobook-nsk.ru/school/#contacts",
           "favicon": "photobook-nsk.ru"
         }
@@ -343,39 +327,23 @@
         1.0,
         15.0
       ]
-    },
-    {
-      "dimensions": [
-        {
-          "name": "https://photobook-nsk.ru/school/#direction/school/questions",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        5.0,
-        0.0,
-        5.0,
-        27.0
-      ]
     }
   ],
-  "total_rows": 20,
+  "total_rows": 18,
   "total_rows_rounded": false,
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 887,
-  "sample_space": 887,
+  "sample_size": 879,
+  "sample_space": 879,
   "data_lag": 0,
   "totals": [
-    887.0,
-    573.0,
-    1823.0,
-    23.67531003,
-    2.05524239,
-    163.28523112
+    879.0,
+    569.0,
+    1792.0,
+    23.54948805,
+    2.03868032,
+    160.63139932
   ],
   "min": [
     1.0,
@@ -386,9 +354,9 @@
     0.0
   ],
   "max": [
-    636.0,
-    448.0,
-    1448.0,
+    631.0,
+    446.0,
+    1425.0,
     100.0,
     5.5,
     618.5
