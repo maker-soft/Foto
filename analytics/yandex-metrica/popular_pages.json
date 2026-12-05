@@ -13,8 +13,8 @@
     "sort": [
       "-ym:pv:pageviews"
     ],
-    "date1": "2026-09-06",
-    "date2": "2026-12-04",
+    "date1": "2026-09-07",
+    "date2": "2026-12-05",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -44,8 +44,8 @@
         }
       ],
       "metrics": [
-        938.0,
-        460.0
+        905.0,
+        446.0
       ]
     },
     {
@@ -56,8 +56,8 @@
         }
       ],
       "metrics": [
-        505.0,
-        233.0
+        502.0,
+        230.0
       ]
     },
     {
@@ -68,8 +68,8 @@
         }
       ],
       "metrics": [
-        244.0,
-        125.0
+        222.0,
+        115.0
       ]
     },
     {
@@ -111,18 +111,6 @@
     {
       "dimensions": [
         {
-          "name": "https://photobook-nsk.ru/school/#direction/school/albums/school-optimal",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        10.0,
-        2.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
           "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/albums/kg-5",
           "favicon": "photobook-nsk.ru"
         }
@@ -130,6 +118,18 @@
       "metrics": [
         5.0,
         5.0
+      ]
+    },
+    {
+      "dimensions": [
+        {
+          "name": "https://photobook-nsk.ru/school/#direction/school/albums/school-optimal",
+          "favicon": "photobook-nsk.ru"
+        }
+      ],
+      "metrics": [
+        5.0,
+        2.0
       ]
     },
     {
@@ -166,42 +166,6 @@
       "metrics": [
         3.0,
         3.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "name": "https://photobook-nsk.ru/#about",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        2.0,
-        1.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/albums/kg-more",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        2.0,
-        2.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "name": "https://photobook-nsk.ru/school/#direction/school/albums/school-classic",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        2.0,
-        1.0
       ]
     },
     {
@@ -255,7 +219,31 @@
     {
       "dimensions": [
         {
+          "name": "https://photobook-nsk.ru/#about",
+          "favicon": "photobook-nsk.ru"
+        }
+      ],
+      "metrics": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "dimensions": [
+        {
           "name": "https://photobook-nsk.ru/#contacts",
+          "favicon": "photobook-nsk.ru"
+        }
+      ],
+      "metrics": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "dimensions": [
+        {
+          "name": "https://photobook-nsk.ru/#home",
           "favicon": "photobook-nsk.ru"
         }
       ],
@@ -280,6 +268,18 @@
       "dimensions": [
         {
           "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/albums/kg-folder",
+          "favicon": "photobook-nsk.ru"
+        }
+      ],
+      "metrics": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "dimensions": [
+        {
+          "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/albums/kg-more",
           "favicon": "photobook-nsk.ru"
         }
       ],
@@ -330,19 +330,19 @@
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 1795,
-  "sample_space": 1795,
+  "sample_size": 1729,
+  "sample_space": 1729,
   "data_lag": 0,
   "totals": [
-    1792.0,
-    569.0
+    1726.0,
+    556.0
   ],
   "min": [
     1.0,
     1.0
   ],
   "max": [
-    938.0,
-    460.0
+    905.0,
+    446.0
   ]
 }
