@@ -17,8 +17,8 @@
     "sort": [
       "ym:s:date"
     ],
-    "date1": "2026-09-08",
-    "date2": "2026-12-06",
+    "date1": "2026-09-09",
+    "date2": "2026-12-07",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -40,21 +40,6 @@
     "funnel_pattern": ""
   },
   "data": [
-    {
-      "dimensions": [
-        {
-          "name": "2026-09-08"
-        }
-      ],
-      "metrics": [
-        7.0,
-        6.0,
-        17.0,
-        14.28571429,
-        2.42857143,
-        151.14285714
-      ]
-    },
     {
       "dimensions": [
         {
@@ -1211,21 +1196,21 @@
       ]
     }
   ],
-  "total_rows": 78,
+  "total_rows": 77,
   "total_rows_rounded": false,
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 834,
-  "sample_space": 834,
+  "sample_size": 827,
+  "sample_space": 827,
   "data_lag": 0,
   "totals": [
-    834.0,
-    548.0,
-    1670.0,
-    24.34052758,
-    2.00239808,
-    155.81654676
+    827.0,
+    544.0,
+    1653.0,
+    24.42563482,
+    1.99879081,
+    155.85610641
   ],
   "min": [
     1.0,
