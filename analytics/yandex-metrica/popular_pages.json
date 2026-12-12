@@ -13,8 +13,8 @@
     "sort": [
       "-ym:pv:pageviews"
     ],
-    "date1": "2026-09-13",
-    "date2": "2026-12-11",
+    "date1": "2026-09-14",
+    "date2": "2026-12-12",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -44,8 +44,8 @@
         }
       ],
       "metrics": [
-        783.0,
-        411.0
+        784.0,
+        418.0
       ]
     },
     {
@@ -56,8 +56,8 @@
         }
       ],
       "metrics": [
-        433.0,
-        203.0
+        423.0,
+        200.0
       ]
     },
     {
@@ -80,8 +80,8 @@
         }
       ],
       "metrics": [
-        31.0,
-        16.0
+        22.0,
+        15.0
       ]
     },
     {
@@ -135,18 +135,6 @@
     {
       "dimensions": [
         {
-          "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/preparation",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        3.0,
-        2.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
           "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/questions",
           "favicon": "photobook-nsk.ru"
         }
@@ -154,6 +142,18 @@
       "metrics": [
         3.0,
         3.0
+      ]
+    },
+    {
+      "dimensions": [
+        {
+          "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/preparation",
+          "favicon": "photobook-nsk.ru"
+        }
+      ],
+      "metrics": [
+        2.0,
+        1.0
       ]
     },
     {
@@ -184,6 +184,18 @@
       "dimensions": [
         {
           "name": "https://photobook-nsk.ru/#home",
+          "favicon": "photobook-nsk.ru"
+        }
+      ],
+      "metrics": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "dimensions": [
+        {
+          "name": "https://photobook-nsk.ru/kindergarten/#direction/kindergarten/albums/kg-folder",
           "favicon": "photobook-nsk.ru"
         }
       ],
@@ -241,24 +253,24 @@
       ]
     }
   ],
-  "total_rows": 17,
+  "total_rows": 18,
   "total_rows_rounded": false,
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 1474,
-  "sample_space": 1474,
+  "sample_size": 1456,
+  "sample_space": 1456,
   "data_lag": 0,
   "totals": [
-    1472.0,
-    515.0
+    1454.0,
+    519.0
   ],
   "min": [
     1.0,
     1.0
   ],
   "max": [
-    783.0,
-    411.0
+    784.0,
+    418.0
   ]
 }
