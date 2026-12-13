@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: yandex-metrica-export
+  cancel-in-progress: false
+
 jobs:
   export:
     runs-on: ubuntu-latest
@@ -25,17 +29,9 @@ jobs:
         env:
           YANDEX_METRIKA_TOKEN: ${{ secrets.YANDEX_METRIKA_TOKEN }}
           YANDEX_METRIKA_COUNTER_ID: '111851028'
-          METRIKA_DAYS: '90'
+          METRIKA_DAYS: '30'
           METRIKA_OUTPUT_DIR: 'analytics/yandex-metrica'
         run: python tools/yandex_metrica_export.py
-
-      - name: Upload analytics artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: yandex-metrica-export
-          path: analytics/yandex-metrica/
-          if-no-files-found: error
-          retention-days: 30
 
       - name: Save aggregated analytics to repository
         run: |
