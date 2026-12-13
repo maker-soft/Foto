@@ -15,8 +15,8 @@
     "sort": [
       "-ym:s:visits"
     ],
-    "date1": "2026-09-14",
-    "date2": "2026-12-12",
+    "date1": "2026-11-14",
+    "date2": "2026-12-13",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -54,9 +54,9 @@
         }
       ],
       "metrics": [
-        383.0,
-        240.0,
-        18.53785901
+        31.0,
+        22.0,
+        22.58064516
       ]
     },
     {
@@ -75,93 +75,9 @@
         }
       ],
       "metrics": [
-        163.0,
-        145.0,
-        26.99386503
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU KRA",
-          "id": "62",
-          "name": "Красноярск"
-        }
-      ],
-      "metrics": [
-        70.0,
-        52.0,
-        24.28571429
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU-MOW",
-          "id": "213",
-          "name": "Москва"
-        }
-      ],
-      "metrics": [
-        49.0,
-        48.0,
-        83.67346939
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU-SPE",
-          "id": "2",
-          "name": "Санкт-Петербург"
-        }
-      ],
-      "metrics": [
-        38.0,
-        35.0,
-        2.63157895
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU BRD",
-          "id": "11314",
-          "name": "Бердск"
-        }
-      ],
-      "metrics": [
-        10.0,
-        4.0,
-        50.0
+        21.0,
+        20.0,
+        66.66666667
       ]
     },
     {
@@ -180,8 +96,8 @@
         }
       ],
       "metrics": [
-        9.0,
-        9.0,
+        8.0,
+        8.0,
         100.0
       ]
     },
@@ -195,141 +111,15 @@
           "name": "Россия"
         },
         {
-          "iso_name": "RU RND",
-          "id": "39",
-          "name": "Ростов-на-Дону"
-        }
-      ],
-      "metrics": [
-        7.0,
-        7.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": null,
-          "id": "10725",
-          "name": "Домодедово"
-        }
-      ],
-      "metrics": [
-        5.0,
-        5.0,
-        20.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU OMS",
-          "id": "66",
-          "name": "Омск"
+          "iso_name": "RU-MOW",
+          "id": "213",
+          "name": "Москва"
         }
       ],
       "metrics": [
         4.0,
         4.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU CEK",
-          "id": "56",
-          "name": "Челябинск"
-        }
-      ],
-      "metrics": [
-        4.0,
-        3.0,
-        25.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU GOJ",
-          "id": "47",
-          "name": "Нижний Новгород"
-        }
-      ],
-      "metrics": [
-        3.0,
-        3.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": null,
-          "id": "20101",
-          "name": "Карасук"
-        }
-      ],
-      "metrics": [
-        2.0,
-        1.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "10105",
-          "icon_type": "country",
-          "iso_name": "SG",
-          "id": "10105",
-          "name": "Сингапур"
-        },
-        {
-          "iso_name": "SG SIN",
-          "id": "10619",
-          "name": "Сингапур"
-        }
-      ],
-      "metrics": [
-        2.0,
-        2.0,
-        100.0
+        75.0
       ]
     },
     {
@@ -351,69 +141,6 @@
         1.0,
         1.0,
         0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "204",
-          "icon_type": "country",
-          "iso_name": "ES",
-          "id": "204",
-          "name": "Испания"
-        },
-        {
-          "iso_name": null,
-          "id": null,
-          "name": null
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "20975",
-          "icon_type": "country",
-          "iso_name": "KH",
-          "id": "20975",
-          "name": "Камбоджа"
-        },
-        {
-          "iso_name": "KH PNH",
-          "id": "21316",
-          "name": "Пномпень"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        100.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU VHS",
-          "id": "10951",
-          "name": "Волжский"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        100.0
       ]
     },
     {
@@ -447,51 +174,9 @@
           "name": "Россия"
         },
         {
-          "iso_name": "RU IKT",
-          "id": "63",
-          "name": "Иркутск"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": null,
-          "id": "20106",
-          "name": "Тогучин"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU TYA",
-          "id": "15",
-          "name": "Тула"
+          "iso_name": "RU-SPE",
+          "id": "2",
+          "name": "Санкт-Петербург"
         }
       ],
       "metrics": [
@@ -520,41 +205,20 @@
         1.0,
         0.0
       ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "84",
-          "icon_type": "country",
-          "iso_name": "US",
-          "id": "84",
-          "name": "США"
-        },
-        {
-          "iso_name": null,
-          "id": null,
-          "name": null
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        100.0
-      ]
     }
   ],
-  "total_rows": 24,
+  "total_rows": 8,
   "total_rows_rounded": false,
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 759,
-  "sample_space": 759,
+  "sample_size": 68,
+  "sample_space": 68,
   "data_lag": 0,
   "totals": [
-    759.0,
-    519.0,
-    25.6916996
+    68.0,
+    57.0,
+    47.05882353
   ],
   "min": [
     1.0,
@@ -562,8 +226,8 @@
     0.0
   ],
   "max": [
-    383.0,
-    240.0,
+    31.0,
+    22.0,
     100.0
   ]
 }
