@@ -15,8 +15,8 @@
     "sort": [
       "-ym:s:visits"
     ],
-    "date1": "2026-11-17",
-    "date2": "2026-12-16",
+    "date1": "2026-11-18",
+    "date2": "2026-12-17",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -75,9 +75,9 @@
         }
       ],
       "metrics": [
-        22.0,
         21.0,
-        68.18181818
+        20.0,
+        71.42857143
       ]
     },
     {
@@ -275,13 +275,13 @@
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 80,
-  "sample_space": 80,
+  "sample_size": 79,
+  "sample_space": 79,
   "data_lag": 0,
   "totals": [
-    80.0,
-    68.0,
-    47.5
+    79.0,
+    67.0,
+    48.10126582
   ],
   "min": [
     1.0,
