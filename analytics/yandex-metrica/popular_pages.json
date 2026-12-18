@@ -13,8 +13,8 @@
     "sort": [
       "-ym:pv:pageviews"
     ],
-    "date1": "2026-11-17",
-    "date2": "2026-12-16",
+    "date1": "2026-11-19",
+    "date2": "2026-12-18",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -44,20 +44,8 @@
         }
       ],
       "metrics": [
-        70.0,
-        50.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "name": "https://photobook-nsk.ru/school/",
-          "favicon": "photobook-nsk.ru"
-        }
-      ],
-      "metrics": [
-        19.0,
-        15.0
+        67.0,
+        48.0
       ]
     },
     {
@@ -70,6 +58,18 @@
       "metrics": [
         18.0,
         16.0
+      ]
+    },
+    {
+      "dimensions": [
+        {
+          "name": "https://photobook-nsk.ru/school/",
+          "favicon": "photobook-nsk.ru"
+        }
+      ],
+      "metrics": [
+        18.0,
+        14.0
       ]
     },
     {
@@ -114,19 +114,19 @@
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 112,
-  "sample_space": 112,
+  "sample_size": 108,
+  "sample_space": 108,
   "data_lag": 0,
   "totals": [
-    112.0,
-    68.0
+    108.0,
+    66.0
   ],
   "min": [
     1.0,
     1.0
   ],
   "max": [
-    70.0,
-    50.0
+    67.0,
+    48.0
   ]
 }
