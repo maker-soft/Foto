@@ -45,9 +45,6 @@ begin
   insert into public.site_visits(visitor_id,session_id,path,referrer_host,device,screen_width)
   values (p_visitor_id,p_session_id,p_path,lower(coalesce(p_referrer_host,'')),p_device,coalesce(p_screen_width,0));
 
-  if random() < 0.005 then
-    delete from public.site_visits where created_at < now()-interval '400 days';
-  end if;
 end;
 $$;
 
@@ -99,7 +96,7 @@ begin
     raise exception 'access denied' using errcode='42501';
   end if;
 
-  d := case when requested_days = 0 then 1 else greatest(1,least(requested_days,365)) end;
+  d := case when requested_days = 0 then 1 else greatest(1,least(requested_days,30)) end;
   today_start := date_trunc('day', now() at time zone site_tz) at time zone site_tz;
   period_start := case
     when requested_days = 0 then today_start

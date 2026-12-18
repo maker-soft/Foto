@@ -153,7 +153,6 @@ begin
   if exists (select 1 from public.site_visits where session_id=p_session_id and path=p_path and created_at > now()-interval '2 seconds') then return; end if;
   insert into public.site_visits(session_id,path,referrer_host,device,screen_width)
   values (p_session_id,p_path,lower(coalesce(p_referrer_host,'')),p_device,coalesce(p_screen_width,0));
-  if random() < 0.005 then delete from public.site_visits where created_at < now()-interval '400 days'; end if;
 end;
 $$;
 revoke all on function public.track_page_view(uuid,text,text,text,integer) from public;
@@ -184,7 +183,7 @@ security definer
 set search_path = ''
 as $$
 declare
-  d integer := greatest(1,least(coalesce(p_days,30),365));
+  d integer := greatest(1,least(coalesce(p_days,30),30));
   result jsonb;
 begin
   if not private.is_site_admin() then raise exception 'access denied' using errcode='42501'; end if;
