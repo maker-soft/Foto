@@ -278,6 +278,7 @@
     'assets/js/config.js', 'assets/js/default-content.js', 'assets/js/backend.js', 'assets/js/site.js', 'assets/js/portable-backup.js',
     'assets/images/favicon.svg', 'assets/images/school-hero.webp', 'assets/images/kindergarten-hero.webp',
     'supabase/schema.sql', 'supabase/security_analytics_upgrade.sql', 'supabase/statistics_ui_upgrade_v7.sql', 'supabase/fix_storage_permissions_v8.sql', 'supabase/unique_visitors_v22.sql',
+    'supabase/migrations/20261213000000_site_visits_retention.sql',
     'БЕЗОПАСНОСТЬ_И_СТАТИСТИКА.md', 'ИНСТРУКЦИЯ_РАЗВЕРТЫВАНИЯ.md', 'ПОЛНЫЙ_БЕКАП_С_ФО_V12.txt'
   ];
 
@@ -295,7 +296,7 @@
       `media/ — все фотографии, использованные в контенте.\n\n` +
       `ПЕРЕНОС НА ДРУГОЙ РЕСУРС\n` +
       `1. Разместите папку project на новом GitHub Pages или другом статическом хостинге.\n` +
-      `2. Создайте новый проект Supabase и выполните SQL-файлы из project/supabase.\n` +
+      `2. Создайте новый проект Supabase и выполните SQL-файлы из project/supabase. Миграцию из supabase/migrations выполните после unique_visitors_v22.sql.\n` +
       `3. Создайте пользователя-администратора lena.foto@mail.ru.\n` +
       `4. Заполните project/assets/js/config.js данными нового Supabase. Пример находится в config.example.js.\n` +
       `5. Откройте /admin/ на новом сайте, войдите и выберите «Резервные копии» → «Восстановить полную ZIP-копию».\n` +

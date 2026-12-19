@@ -6,7 +6,7 @@ Requires:
   YANDEX_METRIKA_TOKEN
 Optional:
   YANDEX_METRIKA_COUNTER_ID (default: 111851028)
-  METRIKA_DAYS (default: 90)
+  METRIKA_DAYS (default: 30)
   METRIKA_OUTPUT_DIR (default: yandex-metrica-export)
 """
 
@@ -27,7 +27,7 @@ from urllib.request import Request, urlopen
 API_BASE = "https://api-metrika.yandex.net"
 COUNTER_ID = os.getenv("YANDEX_METRIKA_COUNTER_ID", "111851028").strip()
 TOKEN = os.getenv("YANDEX_METRIKA_TOKEN", "").strip()
-DAYS = int(os.getenv("METRIKA_DAYS", "90"))
+DAYS = int(os.getenv("METRIKA_DAYS", "30"))
 OUTPUT_DIR = Path(os.getenv("METRIKA_OUTPUT_DIR", "yandex-metrica-export"))
 
 COMMON_METRICS = [
