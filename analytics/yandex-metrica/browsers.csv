@@ -1,15 +1,15 @@
 ﻿ym:s:browser,ym:s:visits,ym:s:users,ym:s:bounceRate
 Google Chrome,27.0,24.0,81.48148148
 Mobile Safari,15.0,14.0,40.0
-Яндекс.Браузер,10.0,6.0,10.0
+Яндекс.Браузер,7.0,4.0,14.28571429
 Chrome Mobile,6.0,6.0,16.66666667
-Firefox Mobile,3.0,2.0,0.0
 MIUI,3.0,2.0,0.0
 Safari,2.0,2.0,100.0
 "WebKit, другие",2.0,2.0,100.0
 Samsung Internet,2.0,1.0,50.0
 HeadlessChrome,2.0,2.0,50.0
 Firefox,1.0,1.0,100.0
+Firefox Mobile,1.0,1.0,0.0
 Яндекс Старт: мобильное приложение,1.0,1.0,100.0
 Edge,1.0,1.0,0.0
 Huawei Browser,1.0,1.0,0.0
