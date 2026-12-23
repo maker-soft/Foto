@@ -17,8 +17,8 @@
     "sort": [
       "-ym:s:visits"
     ],
-    "date1": "2026-11-23",
-    "date2": "2026-12-22",
+    "date1": "2026-11-24",
+    "date2": "2026-12-23",
     "filters": "ym:s:trafficSource=='organic'",
     "limit": 100000,
     "offset": 1,
@@ -81,8 +81,8 @@
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 72,
-  "sample_space": 72,
+  "sample_size": 66,
+  "sample_space": 66,
   "data_lag": 0,
   "totals": [
     2.0,
