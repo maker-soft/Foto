@@ -17,8 +17,8 @@
     "sort": [
       "-ym:s:visits"
     ],
-    "date1": "2026-11-25",
-    "date2": "2026-12-24",
+    "date1": "2026-11-26",
+    "date2": "2026-12-25",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -79,24 +79,6 @@
     {
       "dimensions": [
         {
-          "icon_id": "8",
-          "icon_type": "traffic-source",
-          "name": "Переходы из социальных сетей",
-          "id": "social"
-        }
-      ],
-      "metrics": [
-        3.0,
-        1.0,
-        6.0,
-        0.0,
-        2.0,
-        428.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
           "icon_id": "2",
           "icon_type": "traffic-source",
           "name": "Переходы из поисковых систем",
@@ -111,6 +93,24 @@
         1.0,
         17.0
       ]
+    },
+    {
+      "dimensions": [
+        {
+          "icon_id": "8",
+          "icon_type": "traffic-source",
+          "name": "Переходы из социальных сетей",
+          "id": "social"
+        }
+      ],
+      "metrics": [
+        2.0,
+        1.0,
+        3.0,
+        0.0,
+        1.5,
+        21.5
+      ]
     }
   ],
   "total_rows": 4,
@@ -118,16 +118,16 @@
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 65,
-  "sample_space": 65,
+  "sample_size": 64,
+  "sample_space": 64,
   "data_lag": 0,
   "totals": [
-    65.0,
+    64.0,
     57.0,
-    79.0,
-    53.84615385,
-    1.21538462,
-    53.43076923
+    76.0,
+    54.6875,
+    1.1875,
+    34.875
   ],
   "min": [
     2.0,
@@ -142,7 +142,7 @@
     48.0,
     59.0,
     60.41666667,
-    2.0,
-    428.0
+    1.5,
+    41.60416667
   ]
 }

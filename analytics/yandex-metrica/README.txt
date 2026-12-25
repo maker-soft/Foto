@@ -3,8 +3,8 @@ Yandex Metrica export
 
 Counter: 111851028
 Site: photobook-nsk.ru
-Period: 2026-11-25 .. 2026-12-24
-Generated (UTC): 2026-12-24T08:51:36.211196+00:00
+Period: 2026-11-26 .. 2026-12-25
+Generated (UTC): 2026-12-25T08:59:49.761349+00:00
 
 This archive contains aggregated reports only.
 The OAuth token is never written to the archive.
