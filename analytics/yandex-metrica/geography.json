@@ -15,8 +15,8 @@
     "sort": [
       "-ym:s:visits"
     ],
-    "date1": "2026-11-26",
-    "date2": "2026-12-25",
+    "date1": "2026-11-27",
+    "date2": "2026-12-26",
     "limit": 100000,
     "offset": 1,
     "group": "Week",
@@ -54,9 +54,9 @@
         }
       ],
       "metrics": [
-        25.0,
-        20.0,
-        32.0
+        21.0,
+        19.0,
+        38.0952381
       ]
     },
     {
@@ -75,30 +75,9 @@
         }
       ],
       "metrics": [
-        17.0,
-        16.0,
-        70.58823529
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "96",
-          "icon_type": "country",
-          "iso_name": "DE",
-          "id": "96",
-          "name": "Германия"
-        },
-        {
-          "iso_name": null,
-          "id": null,
-          "name": null
-        }
-      ],
-      "metrics": [
-        8.0,
-        8.0,
-        100.0
+        14.0,
+        13.0,
+        64.28571429
       ]
     },
     {
@@ -120,6 +99,27 @@
         6.0,
         6.0,
         66.66666667
+      ]
+    },
+    {
+      "dimensions": [
+        {
+          "icon_id": "96",
+          "icon_type": "country",
+          "iso_name": "DE",
+          "id": "96",
+          "name": "Германия"
+        },
+        {
+          "iso_name": null,
+          "id": null,
+          "name": null
+        }
+      ],
+      "metrics": [
+        3.0,
+        3.0,
+        100.0
       ]
     },
     {
@@ -174,51 +174,9 @@
           "name": "Россия"
         },
         {
-          "iso_name": "RU EKA",
-          "id": "54",
-          "name": "Екатеринбург"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
           "iso_name": "RU-SPE",
           "id": "2",
           "name": "Санкт-Петербург"
-        }
-      ],
-      "metrics": [
-        1.0,
-        1.0,
-        0.0
-      ]
-    },
-    {
-      "dimensions": [
-        {
-          "icon_id": "225",
-          "icon_type": "country",
-          "iso_name": "RU",
-          "id": "225",
-          "name": "Россия"
-        },
-        {
-          "iso_name": "RU KHV",
-          "id": "76",
-          "name": "Хабаровск"
         }
       ],
       "metrics": [
@@ -270,18 +228,18 @@
       ]
     }
   ],
-  "total_rows": 11,
+  "total_rows": 9,
   "total_rows_rounded": false,
   "sampled": false,
   "contains_sensitive_data": false,
   "sample_share": 1.0,
-  "sample_size": 64,
-  "sample_space": 64,
+  "sample_size": 50,
+  "sample_space": 50,
   "data_lag": 0,
   "totals": [
-    64.0,
-    57.0,
-    54.6875
+    50.0,
+    46.0,
+    54.0
   ],
   "min": [
     1.0,
@@ -289,8 +247,8 @@
     0.0
   ],
   "max": [
-    25.0,
-    20.0,
+    21.0,
+    19.0,
     100.0
   ]
 }
